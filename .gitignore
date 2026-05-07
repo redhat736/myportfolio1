@@ -1,0 +1,22 @@
+# VS Code
+.vscode/
+
+# Node / JS projects
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Windows system files (IMPORTANT)
+AppData/
+Desktop/
+Documents/
+Downloads/
+
+# Cache
+*.cache

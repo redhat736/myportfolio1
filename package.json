@@ -1,0 +1,12 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "Simple portfolio website",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo \"No build step defined for this project.\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
